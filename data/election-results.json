@@ -1,0 +1,245 @@
+{
+  "election": "2026 Victorian state election",
+  "source": "ABC News election results",
+  "source_url": "https://www.abc.net.au/news/elections/vic-election-2026/results/party-totals",
+  "source_updated": "2026-11-28T20:05:19+11:00",
+  "status": "counting",
+  "seats_total": 88,
+  "seats_called": 34,
+  "seats_in_doubt": 54,
+  "percent_counted": 7.2,
+  "votes_counted": 322152,
+  "parties": [
+    {
+      "code": "LIB",
+      "name": "Liberal Party",
+      "seats": 26,
+      "votes": 86383,
+      "share": 26.8,
+      "swing": -2.9,
+      "seat_change": 14,
+      "leading": null
+    },
+    {
+      "code": "ONP",
+      "name": "One Nation Victoria",
+      "seats": 0,
+      "votes": 73151,
+      "share": 22.7,
+      "swing": 22.4,
+      "seat_change": 0,
+      "leading": null
+    },
+    {
+      "code": "ALP",
+      "name": "Labor Party",
+      "seats": 1,
+      "votes": 51087,
+      "share": 15.9,
+      "swing": -20.8,
+      "seat_change": -16,
+      "leading": null
+    },
+    {
+      "code": "GRN",
+      "name": "Greens",
+      "seats": 2,
+      "votes": 51584,
+      "share": 16,
+      "swing": 4.5,
+      "seat_change": 2,
+      "leading": null
+    },
+    {
+      "code": "VS",
+      "name": "Victorian Socialists",
+      "seats": 0,
+      "votes": 11932,
+      "share": 3.7,
+      "swing": 2.4,
+      "seat_change": 0,
+      "leading": null
+    },
+    {
+      "code": "IND",
+      "name": "Independent",
+      "seats": 0,
+      "votes": 11875,
+      "share": 3.7,
+      "swing": 1,
+      "seat_change": 0,
+      "leading": null
+    },
+    {
+      "code": "NAT",
+      "name": "Nationals",
+      "seats": 5,
+      "votes": 25178,
+      "share": 7.8,
+      "swing": 3.1,
+      "seat_change": 0,
+      "leading": null
+    },
+    {
+      "code": "FFP",
+      "name": "Family First Victoria",
+      "seats": 0,
+      "votes": 5041,
+      "share": 1.6,
+      "swing": -1.1,
+      "seat_change": 0,
+      "leading": null
+    },
+    {
+      "code": "AJP",
+      "name": "Animal Justice Party",
+      "seats": 0,
+      "votes": 2802,
+      "share": 0.9,
+      "swing": -0.4,
+      "seat_change": 0,
+      "leading": null
+    },
+    {
+      "code": "LDP",
+      "name": "Libertarian Party",
+      "seats": 0,
+      "votes": 656,
+      "share": 0.2,
+      "swing": 0,
+      "seat_change": 0,
+      "leading": null
+    },
+    {
+      "code": "LCA",
+      "name": "Legalise Cannabis Victoria",
+      "seats": 0,
+      "votes": 575,
+      "share": 0.2,
+      "swing": 0.2,
+      "seat_change": 0,
+      "leading": null
+    },
+    {
+      "code": "DLP",
+      "name": "Democratic Labour Party",
+      "seats": 0,
+      "votes": 271,
+      "share": 0.1,
+      "swing": -0.3,
+      "seat_change": 0,
+      "leading": null
+    },
+    {
+      "code": "TWP",
+      "name": "The West Party",
+      "seats": 0,
+      "votes": 466,
+      "share": 0.2,
+      "swing": 0.2,
+      "seat_change": 0,
+      "leading": null
+    },
+    {
+      "code": "SAL",
+      "name": "Socialist Alliance",
+      "seats": 0,
+      "votes": 278,
+      "share": 0.1,
+      "swing": 0.1,
+      "seat_change": 0,
+      "leading": null
+    },
+    {
+      "code": "SFF",
+      "name": "Shooters, Fishers and Farmers",
+      "seats": 0,
+      "votes": 403,
+      "share": 0.1,
+      "swing": 0,
+      "seat_change": 0,
+      "leading": null
+    },
+    {
+      "code": "CIT",
+      "name": "Australian Citizens Party",
+      "seats": 0,
+      "votes": 130,
+      "share": 0,
+      "swing": 0,
+      "seat_change": 0,
+      "leading": null
+    },
+    {
+      "code": "DEM",
+      "name": "Australian Democrats",
+      "seats": 0,
+      "votes": 96,
+      "share": 0,
+      "swing": 0,
+      "seat_change": 0,
+      "leading": null
+    },
+    {
+      "code": "FINE",
+      "name": "I'm Voting to Avoid the Fine",
+      "seats": 0,
+      "votes": 83,
+      "share": 0,
+      "swing": 0,
+      "seat_change": 0,
+      "leading": null
+    },
+    {
+      "code": "FRP",
+      "name": "Free Palestine",
+      "seats": 0,
+      "votes": 70,
+      "share": 0,
+      "swing": 0,
+      "seat_change": 0,
+      "leading": null
+    },
+    {
+      "code": "MAGA",
+      "name": "The Republican Make Australia Great Again",
+      "seats": 0,
+      "votes": 49,
+      "share": 0,
+      "swing": 0,
+      "seat_change": 0,
+      "leading": null
+    },
+    {
+      "code": "CAN",
+      "name": "Climate Action Now",
+      "seats": 0,
+      "votes": 33,
+      "share": 0,
+      "swing": 0,
+      "seat_change": 0,
+      "leading": null
+    },
+    {
+      "code": "FPV",
+      "name": "Safety Victoria - Violent Crime Prevention",
+      "seats": 0,
+      "votes": 9,
+      "share": 0,
+      "swing": 0,
+      "seat_change": 0,
+      "leading": null
+    },
+    {
+      "code": "OTH",
+      "name": "Others",
+      "seats": 0,
+      "votes": 0,
+      "share": 0,
+      "swing": -8.4,
+      "seat_change": 0,
+      "leading": null
+    }
+  ],
+  "leading_available": false
+}

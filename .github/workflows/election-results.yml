@@ -1,0 +1,41 @@
+name: Refresh election results
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '*/5 * 28-30 11 *'
+    - cron: '*/5 * 1-19 12 *'
+permissions:
+  contents: write
+concurrency:
+  group: election-results
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Check count period
+        id: period
+        run: |
+          today=$(date -u +%Y-%m-%d)
+          if [[ "$today" < "2026-11-28" || "$today" > "2026-12-19" ]]; then
+            echo "active=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "active=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Fetch results
+        if: github.event_name == 'workflow_dispatch' || steps.period.outputs.active == 'true'
+        run: node scripts/update-election.mjs
+      - name: Commit verified snapshot
+        run: |
+          if ! git diff --quiet -- data/election-results.json data/election-health.json; then
+            git config user.name aff-results-bot
+            git config user.email aff-results-bot@users.noreply.github.com
+            git add data/election-results.json data/election-health.json
+            git commit -m "Refresh verified Victorian election results"
+            git push
+          fi
