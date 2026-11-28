@@ -2,22 +2,22 @@
   "election": "2026 Victorian state election",
   "source": "ABC News election results",
   "source_url": "https://www.abc.net.au/news/elections/vic-election-2026/results/party-totals",
-  "source_updated": "2026-11-28T20:42:37+11:00",
+  "source_updated": "2026-11-28T20:43:38+11:00",
   "status": "counting",
   "seats_total": 88,
-  "seats_called": 48,
-  "seats_in_doubt": 40,
+  "seats_called": 47,
+  "seats_in_doubt": 41,
   "percent_counted": 15.3,
   "votes_counted": 681188,
   "parties": [
     {
       "code": "LIB",
       "name": "Liberal Party",
-      "seats": 32,
+      "seats": 31,
       "votes": 190227,
       "share": 27.9,
       "swing": -1.8,
-      "seat_change": 16,
+      "seat_change": 15,
       "leading": null
     },
     {
@@ -37,7 +37,7 @@
       "votes": 113958,
       "share": 16.7,
       "swing": -19.9,
-      "seat_change": -22,
+      "seat_change": -21,
       "leading": null
     },
     {
