@@ -10,9 +10,9 @@ function render(r){
  $('minor-parties').innerHTML=(r?.parties||[]).filter(p=>!people.some(x=>x.code===p.code)&&(p.votes>0||p.seats>0)).sort((a,b)=>b.votes-a.votes).map(p=>'<div class="minor-party"><i></i><strong>'+esc(p.name)+'</strong><span>'+num(p.seats)+' called · '+pct(p.share)+'</span></div>').join('');
  if(!r)return;
  $('counted').textContent=pct(r.percent_counted);$('in-doubt').textContent=num(r.seats_in_doubt);$('updated').textContent='Source updated: '+time(r.source_updated);
- const age=Date.now()-Date.parse(r.source_updated),stale=age>20*60000;
+ const age=Date.now()-Date.parse(r.source_updated),stale=age>5*60000;
  $('result-status').textContent=stale?'Source update delayed':r.status==='counting'?'Results updating':'Awaiting published results';
- $('result-message').classList.toggle('warning',stale);$('result-message').textContent=(stale?'This source snapshot is more than 20 minutes old. ':'')+'Page checks every 30 seconds. Source imports are scheduled every five minutes and may be delayed. Seat-change figures and vote swings are supplied by the source; a partial count is not the final election outcome.';
+ $('result-message').classList.toggle('warning',stale);$('result-message').textContent=(stale?'This source snapshot is more than five minutes old. ':'')+'Page checks every 30 seconds. The importer checks every minute while active; upstream publication and background startup can be delayed. Seat-change figures and vote swings are supplied by the source; a partial count is not the final election outcome.';
 }
 async function load(){if(busy)return;busy=true;$('refresh-results').disabled=true;
  const remote='https://raw.githubusercontent.com/greenwickgov/australia-fiirst-forundatiion/Main/data/election-results.json';
