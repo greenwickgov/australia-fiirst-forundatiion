@@ -10,14 +10,23 @@ function render(r){
  $('minor-parties').innerHTML=(r?.parties||[]).filter(p=>!people.some(x=>x.code===p.code)&&(p.votes>0||p.seats>0)).sort((a,b)=>b.votes-a.votes).map(p=>'<div class="minor-party"><i></i><strong>'+esc(p.name)+'</strong><span>'+num(p.seats)+' called · '+pct(p.share)+'</span></div>').join('');
  if(!r)return;
  $('counted').textContent=pct(r.percent_counted);$('in-doubt').textContent=num(r.seats_in_doubt);$('updated').textContent='Source updated: '+time(r.source_updated);
- const age=Date.now()-Date.parse(r.source_updated),stale=age>5*60000;
+ const age=Date.now()-Date.parse(r.source_updated),stale=age>20*60000;
  $('result-status').textContent=stale?'Source update delayed':r.status==='counting'?'Results updating':'Awaiting published results';
- $('result-message').classList.toggle('warning',stale);$('result-message').textContent=(stale?'This source snapshot is more than five minutes old. ':'')+'Page checks every 30 seconds. The importer checks every minute while active; upstream publication and background startup can be delayed. Seat-change figures and vote swings are supplied by the source; a partial count is not the final election outcome.';
+ $('result-message').classList.toggle('warning',stale);$('result-message').textContent=(stale?'This source snapshot is more than 20 minutes old. ':'')+'Page checks every 30 seconds. Source imports are scheduled every five minutes and may be delayed. Seat-change figures and vote swings are supplied by the source; a partial count is not the final election outcome.';
 }
+let apiChecked=0,lastPageCheck=0;
+function valid(r){return Array.isArray(r?.parties)&&r.seats_total===88&&Number.isFinite(Date.parse(r.source_updated))&&r.parties.every(p=>Number.isInteger(p.seats)&&p.seats>=0)&&r.parties.reduce((n,p)=>n+p.seats,0)===r.seats_called;}
 async function load(){if(busy)return;busy=true;$('refresh-results').disabled=true;
  const remote='https://raw.githubusercontent.com/greenwickgov/australia-fiirst-forundatiion/Main/data/election-results.json';
- try{let r;try{const response=await fetch(remote+'?t='+Date.now(),{cache:'no-store',signal:AbortSignal.timeout(15000)});if(!response.ok)throw Error();r=await response.json();}catch{const response=await fetch('data/election-results.json?t='+Date.now(),{cache:'no-store',signal:AbortSignal.timeout(10000)});if(!response.ok)throw Error();r=await response.json();}
- if(!Array.isArray(r.parties)||r.seats_total!==88||!Number.isFinite(Date.parse(r.source_updated)))throw Error();if(snapshot&&Date.parse(r.source_updated)<Date.parse(snapshot.source_updated))throw Error();snapshot=r;render(r);
- }catch{$('result-status').textContent='Connection unavailable';$('result-message').classList.add('warning');$('result-message').textContent=snapshot?'Unable to retrieve a newer snapshot. The last verified results remain on screen.':'Results are temporarily unavailable. Please refresh or view the linked result source.';}finally{busy=false;$('refresh-results').disabled=false;}}
+ const now=Date.now(),requests=[{url:remote+'?v='+now},{url:'data/election-results.json?v='+now}];
+ // Use the repository API to bypass a stale branch/CDN snapshot. At most
+ // one automatic API request per 75 seconds stays within public rate limits.
+ if(now-apiChecked>=75000){apiChecked=now;requests.unshift({url:'https://api.github.com/repos/greenwickgov/australia-fiirst-forundatiion/contents/data/election-results.json?ref=Main&v='+Math.floor(now/75000),api:true});}
+ let received=0;
+ await Promise.allSettled(requests.map(async req=>{const response=await fetch(req.url,{cache:'no-store',headers:req.api?{Accept:'application/vnd.github.raw+json'}:{},signal:AbortSignal.timeout(12000)});if(!response.ok)throw Error('HTTP '+response.status);let r=await response.json();if(r.encoding==='base64'&&r.content){r=JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(r.content.replace(/\s/g,'')),c=>c.charCodeAt(0))));}if(!valid(r))throw Error('Invalid result snapshot');received++;if(!snapshot||Date.parse(r.source_updated)>=Date.parse(snapshot.source_updated)){snapshot=r;render(r);}lastPageCheck=Date.now();}));
+ if(!received){$('result-status').textContent='Connection unavailable';$('result-message').classList.add('warning');$('result-message').textContent=snapshot?'Unable to retrieve a newer snapshot. The last verified results remain on screen.':'Results are temporarily unavailable. Please refresh or view the linked result source.';}
+ else{$('result-message').textContent+=' Last page check: '+new Intl.DateTimeFormat('en-AU',{timeZone:'Australia/Melbourne',hour:'numeric',minute:'2-digit',second:'2-digit'}).format(new Date(lastPageCheck))+' AEDT.';}
+ busy=false;$('refresh-results').disabled=false;
+}
 render(null);$('refresh-results').addEventListener('click',load);load();setInterval(()=>{if(!document.hidden)load();},30000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)load();});
 })();
