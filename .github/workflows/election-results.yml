@@ -14,7 +14,7 @@ permissions:
   contents: write
 concurrency:
   group: election-results
-  cancel-in-progress: false
+  cancel-in-progress: true
 jobs:
   refresh:
     runs-on: ubuntu-latest
@@ -42,13 +42,17 @@ jobs:
         run: |
           git config user.name aff-results-bot
           git config user.email aff-results-bot@users.noreply.github.com
-          for attempt in $(seq 1 50); do
+          for attempt in $(seq 1 300); do
+            cycle_start=$SECONDS
             git pull --rebase origin Main
             node scripts/update-election.mjs
-            if ! git diff --quiet -- data/election-results.json data/election-health.json; then
+            if ! git diff --quiet -- data/election-results.json; then
               git add data/election-results.json data/election-health.json
               git commit -m "Refresh verified Victorian election results"
               git push origin HEAD:Main
+            else
+              git restore data/election-health.json
             fi
-            if [ "$attempt" -lt 50 ]; then sleep 60; fi
+            elapsed=$((SECONDS - cycle_start))
+            if [ "$attempt" -lt 300 ] && [ "$elapsed" -lt 10 ]; then sleep "$((10 - elapsed))"; fi
           done
