@@ -2,11 +2,11 @@
   "election": "2026 Victorian state election",
   "source": "ABC News election results",
   "source_url": "https://www.abc.net.au/news/elections/vic-election-2026/results/party-totals",
-  "source_updated": "2026-11-28T20:38:36+11:00",
+  "source_updated": "2026-11-28T20:41:12+11:00",
   "status": "counting",
   "seats_total": 88,
-  "seats_called": 45,
-  "seats_in_doubt": 43,
+  "seats_called": 43,
+  "seats_in_doubt": 45,
   "percent_counted": 13.9,
   "votes_counted": 622225,
   "parties": [
@@ -33,7 +33,7 @@
     {
       "code": "ALP",
       "name": "Labor Party",
-      "seats": 3,
+      "seats": 1,
       "votes": 102902,
       "share": 16.6,
       "swing": -20.1,
