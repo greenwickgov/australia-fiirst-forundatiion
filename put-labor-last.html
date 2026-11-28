@@ -7,6 +7,45 @@
   <title>Put Labor Last | Australia First Foundation</title>
   <link rel="stylesheet" href="style.css">
   <link rel="icon" type="image/png" href="assets/favicon.png">
+  <style>
+    .pll-wrap{width:min(1120px,calc(100% - 40px));margin-inline:auto}
+    .pll-hero{padding:142px 0 68px;color:#fff;background:radial-gradient(ellipse at 92% 10%,#214f88,transparent 60%),#061c42}
+    .pll-hero-grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(280px,.85fr);gap:clamp(28px,6vw,90px);align-items:center}
+    .pll-hero h1{font-size:clamp(68px,10vw,144px);margin:18px 0 24px;line-height:.81}
+    .pll-hero h1 span{display:block;color:#ff666f}
+    .pll-hero p{max-width:54ch;color:#d8e5f5;font-size:clamp(16px,2vw,19px);margin:0 0 24px}
+    .pll-ballot{padding:22px;background:#fff;border-radius:24px;box-shadow:0 22px 65px #02132e88;color:#061c42}
+    .pll-ballot-row{display:flex;align-items:center;gap:14px;padding:14px 12px;border-bottom:1px solid #dfe6ef}
+    .pll-ballot-row i{width:23px;height:23px;flex:0 0 23px;border:2px solid currentColor;border-radius:4px}
+    .pll-ballot-row span{height:5px;flex:1;background:#dfe6ef;border-radius:5px}
+    .pll-ballot-row:last-child{margin-top:8px;border:0;background:#c91829;border-radius:10px;color:#fff;font-weight:800}
+    .pll-ballot-row b:last-child{margin-left:auto}
+    .pll-issues{padding:clamp(44px,7vw,90px) 0;background:#f4f7fb}
+    .pll-issues h2{margin:0 0 24px;font:800 clamp(42px,6vw,72px)/.95 "Barlow Condensed",Impact,sans-serif;text-transform:uppercase}
+    .pll-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+    .pll-card{display:flex;flex-direction:column;min-width:0;padding:clamp(20px,3vw,38px);border:1px solid #dfe6ef;border-radius:22px;background:white;box-shadow:0 12px 36px #061c420d}
+    .pll-card h3{margin:0 0 18px;font:800 clamp(32px,4vw,46px)/1 "Barlow Condensed",Impact,sans-serif;text-transform:uppercase}
+    .pll-card p{font-size:16px;color:#34445a;margin:0 0 16px}
+    .pll-metric,.pll-debt{min-height:138px;margin-bottom:22px;padding:17px;border-radius:14px;background:#edf3fa}
+    .pll-metric strong{display:block;font:800 54px/.95 "Barlow Condensed",Impact,sans-serif;color:#ae1625}
+    .pll-metric small{display:block;margin-top:10px;color:#34445a;font-weight:600}
+    .pll-debt{display:grid;gap:10px}
+    .pll-bar-label{display:flex;align-items:baseline;justify-content:space-between;gap:8px;font-size:13px}
+    .pll-bar-label strong{font-size:16px}
+    .pll-bar-track{height:7px;background:#d7e3f1;border-radius:99px;margin-top:4px}
+    .pll-bar-track span{display:block;height:100%;background:#1c56a0;border-radius:inherit}
+    .pll-debt div:last-child .pll-bar-track span{background:#ae1625}
+    .pll-card .pll-source{margin:auto 0 0;padding-top:14px;border-top:1px solid #dfe6ef;font-size:13px}
+    .pll-source a{color:#174a86;text-underline-offset:3px}
+    .pll-footer .legal p{color:#c2d0e0}
+    .pll-issues{scroll-margin-top:105px}
+    @media(max-width:720px){
+      .pll-hero{padding-top:118px;padding-bottom:40px}
+      .pll-grid,.pll-hero-grid{grid-template-columns:1fr}
+      .pll-ballot{max-width:440px;width:100%}
+      .pll-hero h1{font-size:clamp(58px,12vw,96px)}
+    }
+  </style>
 </head>
 <body>
   <header class="site-header">
@@ -18,35 +57,48 @@
     </div>
   </header>
   <main>
-    <section class="page-hero">
-      <div class="wrap">
+    <section class="pll-hero">
+      <div class="pll-wrap pll-hero-grid">
+        <div>
         <span class="eyebrow">2026 Victorian state election</span>
-        <h1 class="display">Put Labor Last</h1>
+        <h1 class="display">Put Labor <span>Last</span></h1>
         <p>Victoria’s Labor government should answer for its oversight of major projects and its plans for rising state debt. The Australia First Foundation urges Victorians to put Labor last.</p>
+          <a class="button white" href="#the-issues">Read the case</a>
+        </div>
+        <div class="pll-ballot" aria-hidden="true">
+          <div class="pll-ballot-row"><i></i><span></span></div>
+          <div class="pll-ballot-row"><i></i><span></span></div>
+          <div class="pll-ballot-row"><i></i><span></span></div>
+          <div class="pll-ballot-row"><i></i><b>Labor</b><b>Last</b></div>
+        </div>
       </div>
     </section>
-    <section class="section content-section">
-      <div class="wrap page-content-stack">
-        <article class="content-block content-block-lead campaign-accent">
-          <div class="content-copy">
-            <h2>Big Build integrity</h2>
+    <section class="pll-issues" id="the-issues">
+      <div class="pll-wrap">
+        <h2>Why put Labor last?</h2>
+        <div class="pll-grid">
+        <article class="pll-card">
+            <h3>Big Build integrity</h3>
+            <div class="pll-metric"><strong>Up to $15bn</strong><small>Disputed estimate of Big Build losses</small></div>
             <p>Barrister Geoffrey Watson SC estimated that corruption and inflated costs on Victoria’s Big Build projects may have cost taxpayers as much as $15 billion. The Victorian government disputes that estimate. In August 2026, the government released the terms of reference for a royal commission into major project integrity.</p>
             <p>Victorians deserve a clear accounting of what happened on publicly funded worksites, who was responsible and how the government will safeguard future contracts.</p>
-            <p class="source-note"><a href="https://www.abc.net.au/news/2026-07-29/victoria-big-build-underbelly-exposed-by-royal-commission/106968696"><u>Reporting on Watson’s estimate</u></a> · <a href="https://www.abc.net.au/news/2026-08-21/royal-commission-geoffrey-watson-big-build-corruption/107063842"><u>Reporting on the royal commission</u></a></p>
-          </div>
-        </article>
-        <article class="content-block">
-          <div class="content-copy">
-            <h2>Rising state debt</h2>
+            <p class="pll-source"><a href="https://www.abc.net.au/news/2026-07-29/victoria-big-build-underbelly-exposed-by-royal-commission/106968696"><u>Reporting on Watson’s estimate</u></a> · <a href="https://www.abc.net.au/news/2026-08-21/royal-commission-geoffrey-watson-big-build-corruption/107063842"><u>Reporting on the royal commission</u></a></p>
+          </article>
+        <article class="pll-card">
+            <h3>Rising state debt</h3>
+            <div class="pll-debt" aria-label="Victoria’s forecast net debt">
+              <div><div class="pll-bar-label"><span>2026–27</span><strong>$175.6bn</strong></div><div class="pll-bar-track" aria-hidden="true"><span style="width:87.8%"></span></div></div>
+              <div><div class="pll-bar-label"><span>2029–30</span><strong>$199.3bn</strong></div><div class="pll-bar-track" aria-hidden="true"><span style="width:99.65%"></span></div></div>
+            </div>
             <p>Victoria’s 2026–27 budget forecasts net debt of $175.6 billion in 2026–27, rising to $199.3 billion by 2029–30. The parliamentary budget estimates report also expects net debt as a share of the state economy to peak at 24.9 per cent in 2026–27 and then decline.</p>
             <p>The Foundation wants the government to explain how it will manage borrowing and interest costs while funding essential services, and to publish the assumptions behind its spending plans.</p>
-            <p class="source-note"><a href="https://www.parliament.vic.gov.au/4aace8/contentassets/eda906e3250747509272fb0a87c4d341/report-on-the-2026-27-budget-estimates.pdf"><u>Victorian Parliament’s 2026–27 Budget Estimates report, Finding 5</u></a></p>
-          </div>
-        </article>
+            <p class="pll-source"><a href="https://www.parliament.vic.gov.au/4aace8/contentassets/eda906e3250747509272fb0a87c4d341/report-on-the-2026-27-budget-estimates.pdf"><u>Victorian Parliament’s 2026–27 Budget Estimates report, Finding 5</u></a></p>
+          </article>
+        </div>
       </div>
     </section>
   </main>
-  <footer class="footer">
+  <footer class="footer pll-footer">
     <div class="wrap">
       <a class="brand" href="index.html">
         <img class="footer-brand-image" src="assets/logo-black.png" alt="">
