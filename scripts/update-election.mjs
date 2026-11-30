@@ -24,7 +24,10 @@ async function main(){
   const next=await fetcher();Sources.validate(next);const target=resolve(root,'data',file);
   const before=existsSync(target)?JSON.parse(readFileSync(target)):null;
   if(before&&Date.parse(next.source_updated)<Date.parse(before.source_updated))throw Error('Older source snapshot');
-  const text=JSON.stringify(next,null,2)+'\n';if(!before||readFileSync(target,'utf8')!==text)writeFileSync(target,text);
+  const material=r=>{if(!r)return null;const value={...r};delete value.source_updated;return JSON.stringify(value);};
+  const text=JSON.stringify(next,null,2)+'\n';
+  // Timestamp-only heartbeats must not continuously cancel Pages deployments.
+  if(material(before)!==material(next))writeFileSync(target,text);
   health.sources[id]={ok:true,source_updated:next.source_updated};
   console.log(id+': verified '+next.source_updated);
  }catch(e){health.sources[id]={ok:false,error:e.message};console.error(id+': last verified figures retained: '+e.message);}}
