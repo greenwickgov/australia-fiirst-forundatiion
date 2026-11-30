@@ -1,0 +1,243 @@
+{
+  "election": "2026 Victorian state election",
+  "source_id": "guardian",
+  "source": "Guardian Australia",
+  "source_url": "https://www.theguardian.com/australia-news/ng-interactive/2026/nov/30/victorian-election-results-2026-live-tracker-victoria-state-poll-who-won-is-winning-votes-count-map-seats-latest-update",
+  "source_updated": "2026-11-30T17:24:57.225318+11:00",
+  "status": "counting",
+  "seat_metric": "projected",
+  "seat_label": "Seats projected by Guardian",
+  "seats_total": 88,
+  "seats_called": 80,
+  "seats_in_doubt": 8,
+  "percent_counted": 73.83,
+  "votes_counted": 3303555,
+  "parties": [
+    {
+      "code": "LIB",
+      "name": "Liberal party",
+      "seats": 55,
+      "votes": null,
+      "share": null,
+      "swing": null,
+      "seat_change": null,
+      "leading": null
+    },
+    {
+      "code": "NAT",
+      "name": "National party",
+      "seats": 11,
+      "votes": null,
+      "share": null,
+      "swing": null,
+      "seat_change": null,
+      "leading": null
+    },
+    {
+      "code": "GRN",
+      "name": "Greens",
+      "seats": 7,
+      "votes": 478456,
+      "share": 14.48,
+      "swing": 2.98,
+      "seat_change": null,
+      "leading": null
+    },
+    {
+      "code": "ALP",
+      "name": "Labor party",
+      "seats": 4,
+      "votes": 600464,
+      "share": 18.18,
+      "swing": -18.48,
+      "seat_change": null,
+      "leading": null
+    },
+    {
+      "code": "ONP",
+      "name": "One Nation",
+      "seats": 2,
+      "votes": 669959,
+      "share": 20.28,
+      "swing": 20,
+      "seat_change": null,
+      "leading": null
+    },
+    {
+      "code": "IND",
+      "name": "Independent",
+      "seats": 1,
+      "votes": 116485,
+      "share": 3.53,
+      "swing": -2.02,
+      "seat_change": null,
+      "leading": null
+    },
+    {
+      "code": "VS",
+      "name": "Victorian Socialists",
+      "seats": null,
+      "seat_change": null,
+      "leading": null,
+      "votes": 129288,
+      "share": 3.91,
+      "swing": 2.58
+    },
+    {
+      "code": "FFP",
+      "name": "Family First",
+      "seats": null,
+      "seat_change": null,
+      "leading": null,
+      "votes": 50609,
+      "share": 1.53,
+      "swing": -1.52
+    },
+    {
+      "code": "AJP",
+      "name": "Animal Justice party",
+      "seats": null,
+      "seat_change": null,
+      "leading": null,
+      "votes": 27188,
+      "share": 0.82,
+      "swing": -1.68
+    },
+    {
+      "code": "MINOR_8",
+      "name": "The West party",
+      "seats": null,
+      "seat_change": null,
+      "leading": null,
+      "votes": 14913,
+      "share": 0.45,
+      "swing": null
+    },
+    {
+      "code": "MINOR_9",
+      "name": "Lib. Dem. party",
+      "seats": null,
+      "seat_change": null,
+      "leading": null,
+      "votes": 7816,
+      "share": 0.24,
+      "swing": -0.15
+    },
+    {
+      "code": "MINOR_10",
+      "name": "Legalise Cannabis",
+      "seats": null,
+      "seat_change": null,
+      "leading": null,
+      "votes": 5481,
+      "share": 0.17,
+      "swing": 0.01
+    },
+    {
+      "code": "MINOR_11",
+      "name": "Socialist Alliance",
+      "seats": null,
+      "seat_change": null,
+      "leading": null,
+      "votes": 4128,
+      "share": 0.12,
+      "swing": null
+    },
+    {
+      "code": "MINOR_12",
+      "name": "DLP",
+      "seats": null,
+      "seat_change": null,
+      "leading": null,
+      "votes": 4030,
+      "share": 0.12,
+      "swing": -1.11
+    },
+    {
+      "code": "MINOR_13",
+      "name": "Shooters, Fishers & Farmers",
+      "seats": null,
+      "seat_change": null,
+      "leading": null,
+      "votes": 1863,
+      "share": 0.06,
+      "swing": -0.26
+    },
+    {
+      "code": "MINOR_14",
+      "name": "The Rep. Make Aus. Great Again",
+      "seats": null,
+      "seat_change": null,
+      "leading": null,
+      "votes": 1620,
+      "share": 0.05,
+      "swing": null
+    },
+    {
+      "code": "MINOR_15",
+      "name": "Aus. Citizens party",
+      "seats": null,
+      "seat_change": null,
+      "leading": null,
+      "votes": 1502,
+      "share": 0.05,
+      "swing": null
+    },
+    {
+      "code": "MINOR_16",
+      "name": "Australian Democrats",
+      "seats": null,
+      "seat_change": null,
+      "leading": null,
+      "votes": 1112,
+      "share": 0.03,
+      "swing": null
+    },
+    {
+      "code": "MINOR_17",
+      "name": "I'm Voting to Avoid the Fine",
+      "seats": null,
+      "seat_change": null,
+      "leading": null,
+      "votes": 959,
+      "share": 0.03,
+      "swing": null
+    },
+    {
+      "code": "MINOR_18",
+      "name": "Free Palestine",
+      "seats": null,
+      "seat_change": null,
+      "leading": null,
+      "votes": 806,
+      "share": 0.02,
+      "swing": null
+    },
+    {
+      "code": "MINOR_19",
+      "name": "Climate Action Now",
+      "seats": null,
+      "seat_change": null,
+      "leading": null,
+      "votes": 336,
+      "share": 0.01,
+      "swing": null
+    },
+    {
+      "code": "MINOR_20",
+      "name": "Safety Victoria",
+      "seats": null,
+      "seat_change": null,
+      "leading": null,
+      "votes": 179,
+      "share": 0.01,
+      "swing": null
+    }
+  ],
+  "coalition_primary": {
+    "votes": 1186361,
+    "share": 35.91,
+    "swing": 1.42
+  },
+  "leading_available": false
+}

@@ -1,0 +1,8 @@
+const {test}=require('node:test'),assert=require('node:assert/strict'),S=require('../election-sources.js');
+const stamp=new Date().toISOString();
+const fw=()=>({TOTAL_SEATS:88,MAJORITY_SEATS:45,parties:[['lib',30],['nat',5],['alp',10],['grn',2],['on',1],['ind',0]].map(([key,value])=>({key,value,name:key})),votesCountedPercent:50});
+const feed=()=>({updated:stamp,partiesTable:[{party:'Coalition',votes:100, votesPercent:40,swing:1},{party:'Labor party',votes:80,votesPercent:32,swing:-2},{party:'Greens',votes:40,votesPercent:16,swing:1},{party:'One Nation',votes:30,votesPercent:12,swing:0}]});
+test('Guardian projections remain explicitly labelled and combined primary votes are not split',()=>{const r=S.guardian(fw(),feed(),stamp);assert.equal(r.seat_metric,'projected');assert.equal(r.parties.find(p=>p.code==='LIB').votes,null);assert.equal(r.coalition_primary.votes,100);assert.equal(r.seats_called,48);});
+test('rejects inconsistent provider files and missing party figures',()=>{assert.throws(()=>S.guardian(fw(),feed(),'2020-01-01'));const bad=fw();bad.parties[0].value=null;assert.throws(()=>S.guardian(bad,feed(),stamp));});
+test('source switch uses a whole snapshot and never adds provider totals',()=>{const g=S.guardian(fw(),feed(),stamp),a={...g,source_id:'abc',seat_metric:'called',source_updated:new Date(Date.now()-60000).toISOString()};assert.equal(S.choose({abc:a,guardian:g},'auto'),g);assert.equal(S.choose({abc:a,guardian:g},'abc'),a);assert.equal(S.choose({abc:a},'guardian'),null);});
+test('one source failing still leaves the other available',()=>{const g=S.guardian(fw(),feed(),stamp);assert.equal(S.choose({guardian:g},'auto'),g);assert.equal(S.choose({},'auto'),null);});

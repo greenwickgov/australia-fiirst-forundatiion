@@ -6,6 +6,7 @@ on:
       - '.github/workflows/election-results.yml'
       - 'scripts/update-election.mjs'
       - 'election-coverage.js'
+      - 'election-sources.js'
   workflow_dispatch:
   schedule:
     - cron: '*/5 * 28-30 11 *'
@@ -37,6 +38,7 @@ jobs:
         run: |
           node --check scripts/update-election.mjs
           node --check election-coverage.js
+          node --test scripts/election-sources.test.cjs
       - name: Keep election results current
         if: steps.period.outputs.active == 'true'
         run: |
@@ -46,8 +48,8 @@ jobs:
             cycle_start=$SECONDS
             git pull --rebase origin Main
             node scripts/update-election.mjs
-            if ! git diff --quiet -- data/election-results.json; then
-              git add data/election-results.json data/election-health.json
+            if ! git diff --quiet -- data/election-results.json data/election-guardian.json; then
+              git add data/election-results.json data/election-guardian.json data/election-health.json
               git commit -m "Refresh verified Victorian election results"
               git push origin HEAD:Main
             else
