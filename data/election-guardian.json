@@ -3,15 +3,15 @@
   "source_id": "guardian",
   "source": "Guardian Australia",
   "source_url": "https://www.theguardian.com/australia-news/ng-interactive/2026/nov/30/victorian-election-results-2026-live-tracker-victoria-state-poll-who-won-is-winning-votes-count-map-seats-latest-update",
-  "source_updated": "2026-12-01T11:16:07.567480+11:00",
+  "source_updated": "2026-12-01T11:17:28.201878+11:00",
   "status": "counting",
   "seat_metric": "projected",
   "seat_label": "Seats projected by Guardian",
   "seats_total": 88,
   "seats_called": 80,
   "seats_in_doubt": 8,
-  "percent_counted": 73.73,
-  "votes_counted": 3297908,
+  "percent_counted": 73.75,
+  "votes_counted": 3299150,
   "parties": [
     {
       "code": "LIB",
@@ -37,7 +37,7 @@
       "code": "GRN",
       "name": "Greens",
       "seats": 7,
-      "votes": 477597,
+      "votes": 477778,
       "share": 14.48,
       "swing": 2.98,
       "seat_change": null,
@@ -47,7 +47,7 @@
       "code": "ALP",
       "name": "Labor party",
       "seats": 4,
-      "votes": 601091,
+      "votes": 601325,
       "share": 18.23,
       "swing": -18.43,
       "seat_change": null,
@@ -57,7 +57,7 @@
       "code": "ONP",
       "name": "One Nation",
       "seats": 2,
-      "votes": 669428,
+      "votes": 669797,
       "share": 20.3,
       "swing": 20.02,
       "seat_change": null,
@@ -67,7 +67,7 @@
       "code": "IND",
       "name": "Independent",
       "seats": 1,
-      "votes": 116099,
+      "votes": 116109,
       "share": 3.52,
       "swing": -2.03,
       "seat_change": null,
@@ -79,7 +79,7 @@
       "seats": null,
       "seat_change": null,
       "leading": null,
-      "votes": 129639,
+      "votes": 129712,
       "share": 3.93,
       "swing": 2.59
     },
@@ -89,7 +89,7 @@
       "seats": null,
       "seat_change": null,
       "leading": null,
-      "votes": 50724,
+      "votes": 50754,
       "share": 1.54,
       "swing": -1.51
     },
@@ -99,7 +99,7 @@
       "seats": null,
       "seat_change": null,
       "leading": null,
-      "votes": 27368,
+      "votes": 27382,
       "share": 0.83,
       "swing": -1.68
     },
@@ -129,7 +129,7 @@
       "seats": null,
       "seat_change": null,
       "leading": null,
-      "votes": 5497,
+      "votes": 5496,
       "share": 0.17,
       "swing": 0.01
     },
@@ -149,7 +149,7 @@
       "seats": null,
       "seat_change": null,
       "leading": null,
-      "votes": 4098,
+      "votes": 4104,
       "share": 0.12,
       "swing": -1.11
     },
@@ -235,8 +235,8 @@
     }
   ],
   "coalition_primary": {
-    "votes": 1181060,
-    "share": 35.82,
+    "votes": 1181386,
+    "share": 35.81,
     "swing": 1.33
   },
   "leading_available": false
