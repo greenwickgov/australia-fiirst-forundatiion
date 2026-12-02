@@ -3,20 +3,20 @@
   "source_id": "guardian",
   "source": "Guardian Australia",
   "source_url": "https://www.theguardian.com/australia-news/ng-interactive/2026/nov/30/victorian-election-results-2026-live-tracker-victoria-state-poll-who-won-is-winning-votes-count-map-seats-latest-update",
-  "source_updated": "2026-12-02T02:26:55.259275+11:00",
+  "source_updated": "2026-12-03T00:13:42.015139+11:00",
   "status": "counting",
   "seat_metric": "projected",
   "seat_label": "Seats projected by Guardian",
   "seats_total": 88,
-  "seats_called": 87,
-  "seats_in_doubt": 1,
-  "percent_counted": 74.49,
-  "votes_counted": 3329012,
+  "seats_called": 84,
+  "seats_in_doubt": 4,
+  "percent_counted": 79.63,
+  "votes_counted": 3554156,
   "parties": [
     {
       "code": "LIB",
       "name": "Liberal party",
-      "seats": 59,
+      "seats": 58,
       "votes": null,
       "share": null,
       "swing": null,
@@ -36,20 +36,20 @@
     {
       "code": "GRN",
       "name": "Greens",
-      "seats": 9,
-      "votes": 480462,
-      "share": 14.43,
-      "swing": 2.93,
+      "seats": 8,
+      "votes": 515788,
+      "share": 14.51,
+      "swing": 3.01,
       "seat_change": null,
       "leading": null
     },
     {
       "code": "ALP",
       "name": "Labor party",
-      "seats": 4,
-      "votes": 605056,
-      "share": 18.18,
-      "swing": -18.48,
+      "seats": 3,
+      "votes": 642029,
+      "share": 18.06,
+      "swing": -18.59,
       "seat_change": null,
       "leading": null
     },
@@ -57,9 +57,9 @@
       "code": "ONP",
       "name": "One Nation",
       "seats": 3,
-      "votes": 677861,
-      "share": 20.36,
-      "swing": 20.08,
+      "votes": 725006,
+      "share": 20.4,
+      "swing": 20.12,
       "seat_change": null,
       "leading": null
     },
@@ -67,9 +67,9 @@
       "code": "IND",
       "name": "Independent",
       "seats": 1,
-      "votes": 116764,
-      "share": 3.51,
-      "swing": -2.04,
+      "votes": 122235,
+      "share": 3.44,
+      "swing": -2.11,
       "seat_change": null,
       "leading": null
     },
@@ -79,7 +79,7 @@
       "seats": null,
       "seat_change": null,
       "leading": null,
-      "votes": 130148,
+      "votes": 138890,
       "share": 3.91,
       "swing": 2.57
     },
@@ -89,9 +89,9 @@
       "seats": null,
       "seat_change": null,
       "leading": null,
-      "votes": 51392,
-      "share": 1.54,
-      "swing": -1.51
+      "votes": 55205,
+      "share": 1.55,
+      "swing": -1.5
     },
     {
       "code": "AJP",
@@ -99,7 +99,7 @@
       "seats": null,
       "seat_change": null,
       "leading": null,
-      "votes": 27538,
+      "votes": 29581,
       "share": 0.83,
       "swing": -1.68
     },
@@ -109,8 +109,8 @@
       "seats": null,
       "seat_change": null,
       "leading": null,
-      "votes": 14880,
-      "share": 0.45,
+      "votes": 15632,
+      "share": 0.44,
       "swing": null
     },
     {
@@ -119,9 +119,9 @@
       "seats": null,
       "seat_change": null,
       "leading": null,
-      "votes": 7913,
+      "votes": 8638,
       "share": 0.24,
-      "swing": -0.15
+      "swing": -0.14
     },
     {
       "code": "MINOR_10",
@@ -129,29 +129,29 @@
       "seats": null,
       "seat_change": null,
       "leading": null,
-      "votes": 5491,
-      "share": 0.16,
+      "votes": 6104,
+      "share": 0.17,
       "swing": 0.01
     },
     {
       "code": "MINOR_11",
-      "name": "Socialist Alliance",
-      "seats": null,
-      "seat_change": null,
-      "leading": null,
-      "votes": 4185,
-      "share": 0.13,
-      "swing": null
-    },
-    {
-      "code": "MINOR_12",
       "name": "DLP",
       "seats": null,
       "seat_change": null,
       "leading": null,
-      "votes": 4124,
-      "share": 0.12,
+      "votes": 4486,
+      "share": 0.13,
       "swing": -1.11
+    },
+    {
+      "code": "MINOR_12",
+      "name": "Socialist Alliance",
+      "seats": null,
+      "seat_change": null,
+      "leading": null,
+      "votes": 4483,
+      "share": 0.13,
+      "swing": null
     },
     {
       "code": "MINOR_13",
@@ -159,7 +159,7 @@
       "seats": null,
       "seat_change": null,
       "leading": null,
-      "votes": 1868,
+      "votes": 2002,
       "share": 0.06,
       "swing": -0.26
     },
@@ -169,7 +169,7 @@
       "seats": null,
       "seat_change": null,
       "leading": null,
-      "votes": 1613,
+      "votes": 1764,
       "share": 0.05,
       "swing": null
     },
@@ -179,7 +179,7 @@
       "seats": null,
       "seat_change": null,
       "leading": null,
-      "votes": 1611,
+      "votes": 1698,
       "share": 0.05,
       "swing": null
     },
@@ -189,7 +189,7 @@
       "seats": null,
       "seat_change": null,
       "leading": null,
-      "votes": 1124,
+      "votes": 1219,
       "share": 0.03,
       "swing": null
     },
@@ -199,7 +199,7 @@
       "seats": null,
       "seat_change": null,
       "leading": null,
-      "votes": 977,
+      "votes": 1089,
       "share": 0.03,
       "swing": null
     },
@@ -209,8 +209,8 @@
       "seats": null,
       "seat_change": null,
       "leading": null,
-      "votes": 802,
-      "share": 0.02,
+      "votes": 945,
+      "share": 0.03,
       "swing": null
     },
     {
@@ -219,7 +219,7 @@
       "seats": null,
       "seat_change": null,
       "leading": null,
-      "votes": 338,
+      "votes": 413,
       "share": 0.01,
       "swing": null
     },
@@ -229,15 +229,15 @@
       "seats": null,
       "seat_change": null,
       "leading": null,
-      "votes": 178,
+      "votes": 219,
       "share": 0.01,
       "swing": null
     }
   ],
   "coalition_primary": {
-    "votes": 1194687,
-    "share": 35.88,
-    "swing": 1.4
+    "votes": 1276730,
+    "share": 35.92,
+    "swing": 1.44
   },
   "leading_available": false
 }
