@@ -1,13 +1,13 @@
 {
-  "checked": "2026-12-06T00:02:28.439Z",
+  "checked": "2026-12-06T00:04:28.813Z",
   "sources": {
     "guardian": {
       "ok": true,
-      "source_updated": "2026-12-06T11:02:20.725572+11:00"
+      "source_updated": "2026-12-06T11:03:30.157793+11:00"
     },
     "abc": {
       "ok": true,
-      "source_updated": "2026-12-06T10:47:44+11:00"
+      "source_updated": "2026-12-06T11:02:50+11:00"
     }
   },
   "ok": true
