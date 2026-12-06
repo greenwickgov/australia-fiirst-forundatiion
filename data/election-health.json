@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-06T22:03:41.583Z",
+  "checked": "2026-12-06T22:04:41.675Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "abc": {
       "ok": true,
-      "source_updated": "2026-12-06T21:03:07+11:00"
+      "source_updated": "2026-12-07T09:02:57+11:00"
     }
   },
   "ok": true
