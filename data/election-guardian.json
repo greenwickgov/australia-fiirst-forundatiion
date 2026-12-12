@@ -3,7 +3,7 @@
   "source_id": "guardian",
   "source": "Guardian Australia",
   "source_url": "https://www.theguardian.com/australia-news/ng-interactive/2026/nov/30/victorian-election-results-2026-live-tracker-victoria-state-poll-who-won-is-winning-votes-count-map-seats-latest-update",
-  "source_updated": "2026-12-12T12:38:46.362152+11:00",
+  "source_updated": "2026-12-12T13:03:33.205547+11:00",
   "status": "counting",
   "seat_metric": "projected",
   "seat_label": "Seats projected by Guardian",
@@ -11,7 +11,7 @@
   "seats_called": 86,
   "seats_in_doubt": 2,
   "percent_counted": 91.19,
-  "votes_counted": 4060713,
+  "votes_counted": 4060705,
   "parties": [
     {
       "code": "LIB",
@@ -37,7 +37,7 @@
       "code": "GRN",
       "name": "Greens",
       "seats": 8,
-      "votes": 610421,
+      "votes": 610428,
       "share": 15.03,
       "swing": 3.53,
       "seat_change": null,
@@ -47,7 +47,7 @@
       "code": "ALP",
       "name": "Labor party",
       "seats": 3,
-      "votes": 728279,
+      "votes": 728270,
       "share": 17.93,
       "swing": -18.72,
       "seat_change": null,
@@ -57,7 +57,7 @@
       "code": "ONP",
       "name": "One Nation",
       "seats": 2,
-      "votes": 831047,
+      "votes": 831056,
       "share": 20.47,
       "swing": 20.18,
       "seat_change": null,
@@ -79,7 +79,7 @@
       "seats": null,
       "seat_change": null,
       "leading": null,
-      "votes": 137798,
+      "votes": 137795,
       "share": 3.39,
       "swing": -2.16
     },
@@ -99,7 +99,7 @@
       "seats": null,
       "seat_change": null,
       "leading": null,
-      "votes": 34886,
+      "votes": 34885,
       "share": 0.86,
       "swing": -1.65
     },
@@ -139,7 +139,7 @@
       "seats": null,
       "seat_change": null,
       "leading": null,
-      "votes": 5269,
+      "votes": 5268,
       "share": 0.13,
       "swing": -1.1
     },
@@ -235,7 +235,7 @@
     }
   ],
   "coalition_primary": {
-    "votes": 1432348,
+    "votes": 1432338,
     "share": 35.27,
     "swing": 0.79
   },
